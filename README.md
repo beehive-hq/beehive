@@ -88,7 +88,7 @@ AI agents themselves run outside BeeHive, in [BeeHive Agents](https://github.com
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="media/architecture-dark.png">
-  <img alt="Analysts, automations and AI agents reach BeeHive; the API, console and MCP server and the worker share PostgreSQL 16; the worker calls your workflows and agents" src="media/architecture-light.png" width="100%">
+  <img alt="Analysts, automations and AI agents reach BeeHive (API, web console, MCP server), which keeps everything in PostgreSQL 16; the worker takes the jobs from PostgreSQL and calls your agents and workflows: BeeHive Agents, any SOAR, workflow or script" src="media/architecture-light.png" width="100%">
 </picture>
 
 - **Backend**: Python 3.12, FastAPI, SQLAlchemy (async), Alembic. A modular monolith, one folder per feature; every change records an audit entry that feeds the timeline, realtime updates and webhooks.
